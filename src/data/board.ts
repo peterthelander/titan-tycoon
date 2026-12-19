@@ -11,7 +11,7 @@ export const BOARD: Square[] = [
   { kind: 'rd', name: 'AI Chip Lab', emoji: '🧠', baseCost: 200, baseRevenue: 50, hypeGain: 0.7 },
   { kind: 'credit', name: 'Credit Desk', emoji: '🏦' },
   { kind: 'rd', name: 'Logistics Network', emoji: '🚚', baseCost: 120, baseRevenue: 35, hypeGain: 0.4 },
-  { kind: 'event', name: 'Market Event', emoji: '🎲' },
+  { kind: 'credit', name: 'Credit Desk', emoji: '🏦' },
   { kind: 'ipo', name: 'IPO / Equity Round', emoji: '📈' },
   { kind: 'paydown', name: 'Pay Down Debt', emoji: '💸' },
   { kind: 'rd', name: 'Acquire Startup', emoji: '🤝', baseCost: 250, baseRevenue: 60, hypeGain: 0.8 },
@@ -19,7 +19,7 @@ export const BOARD: Square[] = [
   { kind: 'rd', name: 'Product Studio', emoji: '🛠️', baseCost: 100, baseRevenue: 30, hypeGain: 0.4 },
   { kind: 'credit', name: 'Credit Desk', emoji: '🏦' },
   { kind: 'rd', name: 'Data Centers', emoji: '🖥️', baseCost: 180, baseRevenue: 45, hypeGain: 0.5 },
-  { kind: 'event', name: 'Market Event', emoji: '🎲' },
+  { kind: 'credit', name: 'Credit Desk', emoji: '🏦' },
   { kind: 'rd', name: 'Global Expansion', emoji: '🌍', baseCost: 220, baseRevenue: 55, hypeGain: 0.6 },
 ]
 
