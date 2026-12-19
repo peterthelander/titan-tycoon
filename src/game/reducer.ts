@@ -1,4 +1,4 @@
-import { BASE_MARKET_VALUE, BOARD, COST_GROWTH, COST_SCALE, COST_SCALE, COST_SCALE, GOAL, MAX_LEVEL, REVENUE_GROWTH } from '../data/board'
+import { BASE_MARKET_VALUE, BOARD, COST_GROWTH, COST_SCALE, GOAL, MAX_LEVEL, REVENUE_GROWTH } from '../data/board'
 import { EVENTS } from '../data/events'
 import deck from '../data/creditAgreements.json'
 import { fmtM as fmt } from './format'
