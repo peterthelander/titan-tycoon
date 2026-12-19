@@ -48,6 +48,13 @@ export function cardsFor(s: GameState): CreditCard[] {
   return (deck as Record<string, CreditCard[]>)[s.company!.id]
 }
 
+// Real-world amounts are the baseline; offers grow with market cap relative to when the card unlocks.
+export function scaleCard(card: CreditCard, cap: number): CreditCard {
+  const ref = Math.max(card.unlockMarketCap, 1000)
+  const amount = Math.round(card.amount * Math.max(1, cap / ref))
+  return { ...card, amount, headline: card.headline.replace(/^\$[\d.]+[BM]/, fmt(amount)) }
+}
+
 export function availableCards(s: GameState): CreditCard[] {
   const cap = marketCap(s)
   return cardsFor(s).filter(
@@ -109,7 +116,7 @@ function land(s: GameState): GameState {
       const cards = availableCards(s)
       if (!cards.length) return { ...s, log: log(s, '🏦 Credit Desk: no agreements available yet.') }
       const [i, seed] = randInt(s.seed, cards.length)
-      return { ...s, seed, pending: { kind: 'credit', card: cards[i] } }
+      return { ...s, seed, pending: { kind: 'credit', card: scaleCard(cards[i], marketCap(s)) } }
     }
     case 'event': {
       const [i, seed] = randInt(s.seed, EVENTS.length)
