@@ -1,5 +1,7 @@
 # Titan Tycoon: Capital Quest
 
+**[▶ Play the live demo](https://peterthelander.github.io/titan-tycoon/)**
+
 Mobile-first board game: grow a company to a **$1T market cap** by rolling dice, investing in R&D, surviving market events and taking credit agreements.
 
 - `npm install && npm run dev` – local dev
