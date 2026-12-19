@@ -62,6 +62,8 @@ export type Pending =
   | { kind: 'paydown' }
   | null
 
+export type Phase = 'idle' | 'rolling' | 'moving' | 'landing'
+
 export type Status = 'playing' | 'won' | 'bankrupt'
 
 export interface GameState {
@@ -79,6 +81,8 @@ export interface GameState {
   lapInterestMult: number
   lapRevenueMult: number
   dice: [number, number] | null
+  phase: Phase
+  moveLeft: number
   pending: Pending
   status: Status
   log: string[]
@@ -87,6 +91,9 @@ export interface GameState {
 export type Action =
   | { type: 'START'; company: Company; seed: number }
   | { type: 'ROLL' }
+  | { type: 'BEGIN_MOVE' }
+  | { type: 'STEP' }
+  | { type: 'LAND' }
   | { type: 'BUY_RD' }
   | { type: 'TAKE_LOAN' }
   | { type: 'TAKE_IPO' }

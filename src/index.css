@@ -20,3 +20,34 @@ body {
   100% { transform: rotate(0) scale(1); }
 }
 .die { animation: bounce-die 0.35s ease-out; }
+@keyframes shake {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  20% { transform: translate(-4px, 3px) rotate(-14deg); }
+  40% { transform: translate(5px, -3px) rotate(12deg); }
+  60% { transform: translate(-3px, -4px) rotate(-10deg); }
+  80% { transform: translate(4px, 3px) rotate(9deg); }
+}
+.shake { animation: shake 0.3s linear infinite; }
+@keyframes hop {
+  0% { transform: translateY(0) scale(1); }
+  40% { transform: translateY(-10px) scale(1.35); }
+  100% { transform: translateY(0) scale(1); }
+}
+.hop { animation: hop 0.3s ease-out; }
+@keyframes bump {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.6) rotate(-8deg); }
+  100% { transform: scale(1); }
+}
+.bump { animation: bump 0.6s ease-out; }
+@keyframes floatup {
+  from { transform: translateY(6px); opacity: 0; }
+  15% { opacity: 1; }
+  to { transform: translateY(-14px); opacity: 0; }
+}
+.floatup { animation: floatup 1.6s ease-out forwards; }
+@keyframes flash {
+  0% { filter: brightness(1.5); transform: scale(1.05); }
+  100% { filter: brightness(1); transform: scale(1); }
+}
+.flash { animation: flash 0.6s ease-out; }

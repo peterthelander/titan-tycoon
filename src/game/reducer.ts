@@ -20,6 +20,8 @@ export const initialState: GameState = {
   lapInterestMult: 1,
   lapRevenueMult: 1,
   dice: null,
+  phase: 'idle',
+  moveLeft: 0,
   pending: null,
   status: 'playing',
   log: [],
@@ -150,18 +152,31 @@ export function reducer(s: GameState, a: Action): GameState {
     case 'QUIT':
       return initialState
     case 'ROLL': {
-      if (s.status !== 'playing' || s.pending) return s
+      if (s.status !== 'playing' || s.pending || s.phase !== 'idle') return s
       const [r1, s1] = randInt(s.seed, 6)
       const [r2, s2] = randInt(s1, 6)
       const roll = r1 + r2 + 2
-      const raw = s.position + roll
-      let next: GameState = { ...s, seed: s2, dice: [r1 + 1, r2 + 1], position: raw % BOARD.length }
-      next.log = log(next, `🎲 Rolled ${roll}.`)
-      if (raw >= BOARD.length) next = passGo(next)
-      next = settle(next)
-      if (next.status !== 'playing') return next
-      return settle(land(next))
+      return {
+        ...s,
+        seed: s2,
+        dice: [r1 + 1, r2 + 1],
+        phase: 'rolling',
+        moveLeft: roll,
+        log: log(s, `🎲 Rolled ${roll}.`),
+      }
     }
+    case 'BEGIN_MOVE':
+      return s.phase === 'rolling' ? { ...s, phase: 'moving' } : s
+    case 'STEP': {
+      if (s.phase !== 'moving') return s
+      let next: GameState = { ...s, position: (s.position + 1) % BOARD.length, moveLeft: s.moveLeft - 1 }
+      if (next.position === 0) next = passGo(next)
+      next = settle(next)
+      if (next.status !== 'playing') return { ...next, phase: 'idle', moveLeft: 0 }
+      return { ...next, phase: next.moveLeft <= 0 ? 'landing' : 'moving' }
+    }
+    case 'LAND':
+      return s.phase === 'landing' ? settle(land({ ...s, phase: 'idle' })) : s
     case 'BUY_RD': {
       if (s.pending?.kind !== 'rd') return s
       const sq = BOARD[s.pending.square]
