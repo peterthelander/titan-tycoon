@@ -23,5 +23,8 @@ export const BOARD: Square[] = [
   { kind: 'rd', name: 'Global Expansion', emoji: '🌍', baseCost: 220, baseRevenue: 55, hypeGain: 0.6 },
 ]
 
-export const COST_GROWTH = 1.6
-export const REVENUE_GROWTH = 2.4
+export const COST_GROWTH = 2.0
+export const COST_SCALE = 3.5
+
+
+export const REVENUE_GROWTH = 4.6

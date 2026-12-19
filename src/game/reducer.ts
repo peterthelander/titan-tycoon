@@ -1,4 +1,4 @@
-import { BASE_MARKET_VALUE, BOARD, COST_GROWTH, GOAL, MAX_LEVEL, REVENUE_GROWTH } from '../data/board'
+import { BASE_MARKET_VALUE, BOARD, COST_GROWTH, COST_SCALE, COST_SCALE, COST_SCALE, GOAL, MAX_LEVEL, REVENUE_GROWTH } from '../data/board'
 import { EVENTS } from '../data/events'
 import deck from '../data/creditAgreements.json'
 import { fmtM as fmt } from './format'
@@ -41,7 +41,7 @@ export function leverage(s: GameState): Leverage {
   return 'Safe'
 }
 
-export const upgradeCost = (sq: Square, level: number) => Math.round(sq.baseCost! * COST_GROWTH ** level)
+export const upgradeCost = (sq: Square, level: number) => Math.round(sq.baseCost! * COST_SCALE * COST_GROWTH ** level)
 export const upgradeRevenue = (sq: Square, level: number) => Math.round(sq.baseRevenue! * REVENUE_GROWTH ** level)
 
 export function cardsFor(s: GameState): CreditCard[] {
