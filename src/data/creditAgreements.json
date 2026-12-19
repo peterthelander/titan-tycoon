@@ -7,7 +7,7 @@
       "blurb": "Flexible, low rate",
       "nod": "Based on Amazon's 2015 revolving credit agreement",
       "amount": 2000,
-      "ratePerLap": 0.03,
+      "ratePerLap": 0.045,
       "unlockMarketCap": 0,
       "dueInLaps": null
     },
@@ -18,7 +18,7 @@
       "blurb": "Cheap cash, tighter clock: due in 4 laps",
       "nod": "Based on Amazon's 2025 unsecured 364-day revolver",
       "amount": 5000,
-      "ratePerLap": 0.02,
+      "ratePerLap": 0.03,
       "unlockMarketCap": 3000,
       "dueInLaps": 4
     },
@@ -29,7 +29,7 @@
       "blurb": "Massive cash for late-game expansion",
       "nod": "Based on Amazon's 2026 DDTL",
       "amount": 17500,
-      "ratePerLap": 0.05,
+      "ratePerLap": 0.075,
       "unlockMarketCap": 20000,
       "dueInLaps": null
     }
@@ -42,7 +42,7 @@
       "blurb": "Flexible, low rate",
       "nod": "Inspired by big-tech investment-grade revolvers",
       "amount": 3000,
-      "ratePerLap": 0.025,
+      "ratePerLap": 0.0375,
       "unlockMarketCap": 0,
       "dueInLaps": null
     },
@@ -53,7 +53,7 @@
       "blurb": "Cheap cash, tighter clock: due in 4 laps",
       "nod": "Inspired by acquisition bridge financing",
       "amount": 6000,
-      "ratePerLap": 0.02,
+      "ratePerLap": 0.03,
       "unlockMarketCap": 4000,
       "dueInLaps": 4
     },
@@ -64,7 +64,7 @@
       "blurb": "Big cash for datacenter buildout",
       "nod": "Inspired by hyperscaler datacenter financing",
       "amount": 15000,
-      "ratePerLap": 0.045,
+      "ratePerLap": 0.0675,
       "unlockMarketCap": 20000,
       "dueInLaps": null
     }
@@ -77,7 +77,7 @@
       "blurb": "Flexible, low rate",
       "nod": "Inspired by chip-maker working-capital lines",
       "amount": 1500,
-      "ratePerLap": 0.035,
+      "ratePerLap": 0.0525,
       "unlockMarketCap": 0,
       "dueInLaps": null
     },
@@ -88,7 +88,7 @@
       "blurb": "Cheap cash, tighter clock: due in 4 laps",
       "nod": "Inspired by short-term supply-chain financing",
       "amount": 4000,
-      "ratePerLap": 0.025,
+      "ratePerLap": 0.0375,
       "unlockMarketCap": 3000,
       "dueInLaps": 4
     },
@@ -99,7 +99,7 @@
       "blurb": "Massive cash for fab and GPU capacity",
       "nod": "Inspired by capacity-expansion term loans",
       "amount": 12000,
-      "ratePerLap": 0.055,
+      "ratePerLap": 0.0825,
       "unlockMarketCap": 15000,
       "dueInLaps": null
     }

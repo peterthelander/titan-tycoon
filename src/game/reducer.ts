@@ -214,8 +214,8 @@ export function reducer(s: GameState, a: Action): GameState {
     case 'TAKE_IPO': {
       if (s.pending?.kind !== 'ipo') return s
       const raise = Math.round(marketCap(s) * 0.15)
-      const next: GameState = { ...s, cash: s.cash + raise, dilution: s.dilution * 0.9, pending: null }
-      return settle({ ...next, log: log(next, `📈 Equity round raised ${fmt(raise)} (market cap -10%)`) })
+      const next: GameState = { ...s, cash: s.cash + raise, dilution: s.dilution * 0.75, pending: null }
+      return settle({ ...next, log: log(next, `📈 Equity round raised ${fmt(raise)} (market cap -25%)`) })
     }
     case 'REPAY': {
       if (s.pending?.kind !== 'paydown') return s

@@ -107,7 +107,7 @@ export default function Modals({ state, dispatch }: { state: GameState; dispatch
           <div className="text-5xl">📈</div>
           <h2 className="text-xl font-black">Equity Round</h2>
           <p className="my-2 text-sm text-slate-600">
-            Raise <b>{fmtM(raise)}</b> cash. Dilution cuts market cap by 10% (stacks).
+            Raise <b>{fmtM(raise)}</b> cash. Dilution cuts market cap by 25% (stacks).
           </p>
           <div className="flex flex-col gap-2">
             <button className={`${btn} bg-violet-600 text-white`} onClick={() => dispatch({ type: 'TAKE_IPO' })}>Raise {fmtM(raise)}</button>
