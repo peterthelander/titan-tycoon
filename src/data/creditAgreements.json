@@ -1,0 +1,107 @@
+{
+  "amazon": [
+    {
+      "id": "amzn-2015-rcf",
+      "headline": "$2.0B Credit Agreement",
+      "type": "Revolving Credit Line",
+      "blurb": "Flexible, low rate",
+      "nod": "Based on Amazon's 2015 revolving credit agreement",
+      "amount": 2000,
+      "ratePerLap": 0.03,
+      "unlockMarketCap": 0,
+      "dueInLaps": null
+    },
+    {
+      "id": "amzn-2025-364",
+      "headline": "$5.0B 364-Day Revolver",
+      "type": "Short-Term Bridge",
+      "blurb": "Cheap cash, tighter clock: due in 4 laps",
+      "nod": "Based on Amazon's 2025 unsecured 364-day revolver",
+      "amount": 5000,
+      "ratePerLap": 0.02,
+      "unlockMarketCap": 3000,
+      "dueInLaps": 4
+    },
+    {
+      "id": "amzn-2026-ddtl",
+      "headline": "$17.5B Delayed Draw Term Loan",
+      "type": "Mega CapEx Loan",
+      "blurb": "Massive cash for late-game expansion",
+      "nod": "Based on Amazon's 2026 DDTL",
+      "amount": 17500,
+      "ratePerLap": 0.05,
+      "unlockMarketCap": 20000,
+      "dueInLaps": null
+    }
+  ],
+  "microsoft": [
+    {
+      "id": "msft-rcf",
+      "headline": "$3.0B Revolving Facility",
+      "type": "Revolving Credit Line",
+      "blurb": "Flexible, low rate",
+      "nod": "Inspired by big-tech investment-grade revolvers",
+      "amount": 3000,
+      "ratePerLap": 0.025,
+      "unlockMarketCap": 0,
+      "dueInLaps": null
+    },
+    {
+      "id": "msft-bridge",
+      "headline": "$6.0B 364-Day Bridge",
+      "type": "Short-Term Bridge",
+      "blurb": "Cheap cash, tighter clock: due in 4 laps",
+      "nod": "Inspired by acquisition bridge financing",
+      "amount": 6000,
+      "ratePerLap": 0.02,
+      "unlockMarketCap": 4000,
+      "dueInLaps": 4
+    },
+    {
+      "id": "msft-term",
+      "headline": "$15.0B Term Loan",
+      "type": "Mega CapEx Loan",
+      "blurb": "Big cash for datacenter buildout",
+      "nod": "Inspired by hyperscaler datacenter financing",
+      "amount": 15000,
+      "ratePerLap": 0.045,
+      "unlockMarketCap": 20000,
+      "dueInLaps": null
+    }
+  ],
+  "nvidia": [
+    {
+      "id": "nvda-rcf",
+      "headline": "$1.5B Revolving Facility",
+      "type": "Revolving Credit Line",
+      "blurb": "Flexible, low rate",
+      "nod": "Inspired by chip-maker working-capital lines",
+      "amount": 1500,
+      "ratePerLap": 0.035,
+      "unlockMarketCap": 0,
+      "dueInLaps": null
+    },
+    {
+      "id": "nvda-bridge",
+      "headline": "$4.0B 364-Day Revolver",
+      "type": "Short-Term Bridge",
+      "blurb": "Cheap cash, tighter clock: due in 4 laps",
+      "nod": "Inspired by short-term supply-chain financing",
+      "amount": 4000,
+      "ratePerLap": 0.025,
+      "unlockMarketCap": 3000,
+      "dueInLaps": 4
+    },
+    {
+      "id": "nvda-ddtl",
+      "headline": "$12.0B Delayed Draw Term Loan",
+      "type": "Mega CapEx Loan",
+      "blurb": "Massive cash for fab and GPU capacity",
+      "nod": "Inspired by capacity-expansion term loans",
+      "amount": 12000,
+      "ratePerLap": 0.055,
+      "unlockMarketCap": 15000,
+      "dueInLaps": null
+    }
+  ]
+}

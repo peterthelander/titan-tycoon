@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: linear-gradient(160deg, #fdf2f8, #eef2ff 50%, #ecfeff);
+  font-family: ui-rounded, 'Nunito', system-ui, sans-serif;
+  color: #1e1b4b;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes pop {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.pop { animation: pop 0.18s ease-out; }
+@keyframes bounce-die {
+  0% { transform: rotate(-20deg) scale(0.7); }
+  60% { transform: rotate(8deg) scale(1.1); }
+  100% { transform: rotate(0) scale(1); }
+}
+.die { animation: bounce-die 0.35s ease-out; }
